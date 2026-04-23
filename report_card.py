@@ -50,9 +50,9 @@ def display_report(scores):
     
     print("=== Grade Report ===")
     print(f"Total Scores: {stats['count']}")
-    print(f"Total Scores: {stats['average']}")
-    print(f"Total Scores: {stats['highest']}")
-    print(f"Total Scores: {stats['lowest']}")
+    print(f"Average Score: {stats['average']}")
+    print(f"Highest Score: {stats['highest']}")
+    print(f"Lowest Score: {stats['lowest']}")
     print(f"\nPassing: {passing} ({passing/stats['count']*100:.0f}%)")
     
     for grade, count in grades.items():
@@ -60,7 +60,7 @@ def display_report(scores):
         
 print(display_report(scores))
 
-# Calculate stats for a different setc
+# Calculate stats for a different set
 honor_scores = [90, 98, 96, 97, 91]
 
 print(display_report(honor_scores))
