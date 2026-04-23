@@ -60,7 +60,7 @@ def display_report(scores):
         
 print(display_report(scores))
 
-# Calculate stats for a different set
+# Calculate stats for a different set of scores
 honor_scores = [90, 98, 96, 97, 91]
 
 print(display_report(honor_scores))
